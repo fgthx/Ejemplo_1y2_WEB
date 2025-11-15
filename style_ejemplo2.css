@@ -1,0 +1,36 @@
+
+/* Centrar todo el contenido del body vertical y horizontalmente */
+html, body {
+    height: 100%;
+}
+body {
+    margin: 0;
+    min-height: 100vh; /* asegura que ocupe al menos la altura de la ventana */
+    display: flex;
+    align-items: center; /* centrado vertical */
+    justify-content: center; /* centrado horizontal */
+    flex-direction: column; /* apilar hijos en columna */
+    gap: 1rem;
+    background: #f8f9fa; /* color suave de fondo (opcional) */
+}
+/* Ajustes para el formulario */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    background: #ffffff;
+    padding: 1rem 1.25rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    max-width: 480px;
+    width: 100%;
+    box-sizing: border-box;
+}
+input[type="text"], input[type="number"] {
+    padding: 0.5rem;
+    border: 1px solid #ced4da;
+    border-radius: 0.25rem;
+    width: 100%;
+    box-sizing: border-box;
+}
+button { padding: 0.5rem 0.75rem; border-color: #ffffff;}
